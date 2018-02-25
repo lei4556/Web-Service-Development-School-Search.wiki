@@ -1,4 +1,4 @@
-![](https://www.processon.com/diagraming/5a91a398e4b0874437cf0eab)
+![](http://www.processon.com/diagraming/5a91a398e4b0874437cf0eab)
 Welcome to the Web-Service-Development-School-Search wiki!
 
 The Program is a Web Service Development related to school search and education recommendation. The project provide the function or searching schools for users. For each school, related website will show detailed information and reviews which can help users determine which school is a better choice. Alse, the website provide in-school student the function to check the scores. The user is available to search school based on school name, zip code, city or full address. Once the user find a school, the information including description, rating,address and others will be visible. Every user is able to view the comments on each school. The comments are reviewed by students. The user with specific roles will be able to see the scores in school. Users can communicate by messages or images.
